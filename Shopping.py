@@ -1,17 +1,26 @@
-purchase_amount = float(input("Enter purchase amount: Rs. "))
+shoes_name = input("Enter shoes name: ")
+shoes_price = float(input("Enter shoes price: Rs. "))
 
-if purchase_amount < 2000:
-    discount_rate = 5
-elif purchase_amount <= 5000:
-    discount_rate = 10
-else:
-    discount_rate = 15
+clothes_name = input("Enter clothes name: ")
+clothes_price = float(input("Enter clothes price: Rs. "))
 
-discount = purchase_amount * discount_rate / 100
-final_amount = purchase_amount - discount
+smartphone_name = input("Enter smartphone name: ")
+smartphone_price = float(input("Enter smartphone price: Rs. "))
+
+watch_name = input("Enter smart watch name: ")
+watch_price = float(input("Enter smart watch price: Rs. "))
+
+total_amount = (
+    shoes_price
+    + clothes_price
+    + smartphone_price
+    + watch_price
+)
 
 print("\n--- Purchase Details ---")
-print("Purchase Amount: Rs.", purchase_amount)
-print("Discount:", discount_rate, "%")
-print("Discount Amount: Rs.", discount)
-print("Amount Payable: Rs.", final_amount)
+print(shoes_name, ": Rs.", shoes_price)
+print(clothes_name, ": Rs.", clothes_price)
+print(smartphone_name, ": Rs.", smartphone_price)
+print(watch_name, ": Rs.", watch_price)
+
+print("Total Purchase Amount: Rs.", total_amount)
